@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ETIAS MINI BOT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="logo.png" alt="ETIAS Logo" class="logo" />
+      <h1>ETIAS MINI BOT</h1>
+      <p>Connect your WhatsApp with a pairing code</p>
+      <button id="toggleDarkMode">🌙 Toggle Dark Mode</button>
+    </header>
+
+    <main>
+      <section class="pairing-section">
+        <button id="getCodeBtn">Generate Pairing Code</button>
+        <div class="code-box">
+          <pre id="pairingCode">Your code will appear here</pre>
+          <button id="copyCode">📋 Copy Code</button>
+        </div>
+        <p class="instructions">
+          Open WhatsApp → Tap 3 dots → Linked Devices → Link Device → Enter Pairing Code
+        </p>
+      </section>
+
+      <section class="features">
+        <div class="feature fade-in delay-1">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-text">Fast Setup</div>
+        </div>
+        <div class="feature fade-in delay-2">
+          <div class="feature-icon">🔐</div>
+          <div class="feature-text">Secure</div>
+        </div>
+        <div class="feature fade-in delay-3">
+          <div class="feature-icon">🤖</div>
+          <div class="feature-text">Smart Automation</div>
+        </div>
+        <div class="feature fade-in delay-4">
+          <div class="feature-icon">📡</div>
+          <div class="feature-text">Real-time Connection</div>
+        </div>
+      </section>
+
+      <div class="channel-link">
+        <a href="https://whatsapp.com/channel/0029VbBRrywFi8xkbMhdeC0l" target="_blank">📢 Join our WhatsApp Channel</a>
+      </div>
+    </main>
+
+    <footer>
+      ETIAS GROUP © <span id="year"></span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
